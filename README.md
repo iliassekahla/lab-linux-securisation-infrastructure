@@ -185,8 +185,8 @@ lab-linux-securisation-infrastructure/
 │   ├── 16-maintenance-script.png
 │   ├── 17-maintenance-script-run.png
 │   └── 18-ssh-hardening-config.png
-└── docs/
-    └── compte-rendu-lab-linux.pdf
+└── scripts/
+    └── maintenance.sh
 ```
 
 ---
